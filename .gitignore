@@ -1,0 +1,44 @@
+# === Python bytecode and virtual environments ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+mye/
+ml/
+microsoft_model/
+mode_with_megavul/
+msr_model/
+model_with_threshold/
+threat_model/
+
+# === Node.js ===
+**/node_modules/
+**/package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Brownie build files ===
+**/build/
+**/deployed_address.txt
+!deployed_addresses.json
+
+# === VSCode and editor files ===
+.vscode/
+*.swp
+*~
+
+# === System files ===
+.DS_Store
+Thumbs.db
+
+# === Git conflict leftovers ===
+*.orig
+
+# === Environment/Secrets ===
+.env
+.env.*
+
+/codeql-linux64.zip
